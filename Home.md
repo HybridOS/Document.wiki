@@ -1,4 +1,4 @@
-Openthos wiki list
+Welcome to Emindsoft android pc os wiki
 ===
 
 
