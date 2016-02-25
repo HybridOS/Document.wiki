@@ -34,8 +34,7 @@ qcow支持数据大小动态的增加，而不是一开始就固定大小了，�
 
 ```-hda``` 是分配给客户机的IDE硬盘（即前面准备的镜像文件）；
 
-```-cdrom```是分配客户机的光驱。
-
+```-cdrom``` 是分配客户机的光驱。
 
 默认情况下，QEMU会启动一个VNC server端口（如上面的::1:5900），可以用vncviwer工具来连接到QEMU的VNC端口查看客户机。
 出现如下信息：
@@ -50,7 +49,7 @@ VNC server running on `127.0.0.1:5900'
 
 `qemu-system-x86_64 vdisk.img -m 1024 -enable-kvm`
 
-If you’re on Fedora/RHEL/CentOS (and installed a kvm package and not built kvm yourself from source) then substitute qemu-kvm for qemu-system-x86_64
+【note】If you’re on Fedora/RHEL/CentOS (and installed a kvm package and not built kvm yourself from source) then substitute qemu-kvm for qemu-system-x86_64
 
 
 **【NOTE】** 我尝试了下面三个版本：
