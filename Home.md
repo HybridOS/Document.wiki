@@ -13,7 +13,7 @@ Welcome to Emindsoft android pc os wiki
 
 ### Getting start
 
-* **[[How to get an openthos-image and install|Installation and Running Builds]]**
+* **[[Get ISO and Install|Installation and Running Builds]]**
 
 
 
