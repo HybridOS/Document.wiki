@@ -60,6 +60,7 @@ Android-x86    **  kitkat-x86** 分支对应的 4.4版本，使用live模式和�
  Android-x86 **marshmallow-x86** 分支对应的6.0版本，可以正常启动且可以进行简单的使用，没有进行深入的测试；
 
 Screenshoot lollipop-x86：
-![lollipop-x86-on-qemu](/home/zhongtian/Downloads/android-x86-5.1.1-on-qemu.png?imageView2/2/w/200  "lollipop-x86-on-qemu")
+![lollipop-x86-on-qemu](https://github.com/HybridOS/Document/blob/master/picture/android-x86-5.1.1-on-qemu.png?imageView2/2/w/200  "lollipop-x86-on-qemu")
 
-Screenshoot marshmallow-x86![marshmallow-x86-on-qemu](/home/zhongtian/Pictures/qemu-run-lollipop-x86.png  "marshmallow-x86-on-qemu")：
+Screenshoot marshmallow-x86：
+![marshmallow-x86-on-qemu](https://github.com/HybridOS/Document/blob/master/picture/marshmallow-x86-on-qemu.png  "marshmallow-x86-on-qemu")：
