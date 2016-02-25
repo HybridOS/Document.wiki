@@ -9,21 +9,33 @@
 
 ```qemu-img create -f qcow2 vdisk.img 10G```
 
-qcow2是一种硬盘的格式,比qcow更新,qcow2 is an updated version of the qcow format, intended to supersede it. 
-The main difference with the original is that qcow2 supports multiple virtual machine snapshots through 
-a new, flexible model for storing snapshots. 
-qcow支持数据大小动态的增加.而不是一开始就固定大小了.直接分配那么大的位置占空间
+qcow2是一种硬盘的格式,比qcow更新；
+qcow2 is an updated version of the qcow format, intended to supersede it. 
+
+The main difference with the original is that qcow2 supports multiple 
+
+virtual machine snapshots through a new, flexible model for storing snapshots. 
+
+qcow支持数据大小动态的增加，而不是一开始就固定大小了，直接分配那么大的位置占空间。
 
 ###第二步 安装iso并运行
+
 ```qemu-system-x86_64 -enable-kvm -m 1024 -smp 2 -boot order=dc -hda /opt/vdisk.img -cdrom android_x86.iso```
 
 选项解释：
+
 ```-enable-kvm``` 是使用kvm内核,不用qemu的内核,开启虚拟机加速；
+
 ```-m 1024 ```是给客户机分配1024MB内存；
+
 ```-smp 1``` 是给客户机分配1个CPU；
+
 ```-boot order=dc ```是指定系统的启动顺序为光驱(d: CD-ROM)、硬盘(c: hard Disk)；
+
 ```-hda``` 是分配给客户机的IDE硬盘（即前面准备的镜像文件）；
+
 ```-cdrom```是分配客户机的光驱。
+
 
 默认情况下，QEMU会启动一个VNC server端口（如上面的::1:5900），可以用vncviwer工具来连接到QEMU的VNC端口查看客户机。
 出现如下信息：
@@ -34,8 +46,9 @@ VNC server running on `127.0.0.1:5900'
 接下来就是普通的安装操作系统了.在安装结束后,我们需要进行重启,可能就出现问题了.
 这是将原先的虚拟机ctrl+c强制结束了.然后再次运行虚拟机
 
-第三步,运行刚刚安装的操作系统
-```qemu-system-x86_64 vdisk.img -m 1024 -enable-kvm```
+### 第三步 运行刚刚安装的操作系统
+
+`qemu-system-x86_64 vdisk.img -m 1024 -enable-kvm`
 
 If you’re on Fedora/RHEL/CentOS (and installed a kvm package and not built kvm yourself from source) then substitute qemu-kvm for qemu-system-x86_64
 
