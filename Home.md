@@ -1,4 +1,4 @@
-Welcome to Emindsoft android pc os wiki
+Welcome to EmindSoft HybridOS Wiki
 ===
 
 
