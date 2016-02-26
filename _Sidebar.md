@@ -13,7 +13,7 @@
 
 ### Getting start
 
-* **[[How to get an openthos-image]]**
+* **[[How to get iso image]]**
 * **[[How to install|Installation and Running Builds]]**
 
 
