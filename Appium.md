@@ -1,3 +1,5 @@
+工作机环境：ubuntu15.10
+
 ##安装 nodejs/npm:
 
 >sudo apt-get update
