@@ -13,7 +13,7 @@ Welcome to EmindSoft HybridOS Wiki
 
 ### Getting start
 
-* **[[Get ISO and Install|Installation and Running Builds]]**
+* **[[Get ISO and Install|Installation]]**
 
 
 
