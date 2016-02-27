@@ -1,4 +1,4 @@
 #Automatation Testing Analysis
-* [[CTS|https://github.com/HybridOS/Document/wiki/CTS]]
+* **[[CTS-Compatibility Test Suite|https://github.com/HybridOS/Document/wiki/CTS]]**
 * [[Appium]]
 * [[Sikuli]]
