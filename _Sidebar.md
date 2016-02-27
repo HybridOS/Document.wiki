@@ -22,7 +22,7 @@
 * **[[Requirements]]**
 * **[[Establishing a Build Environment]]**
 
-* **[[Downloading the Source|Downloading the source]]**
+* **[[Download and Building|Download and Building]**
 
 * **[[How to Building the System]]**
 
