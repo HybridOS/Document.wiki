@@ -13,8 +13,7 @@
 
 ### Getting start
 
-* **[[How to get iso image]]**
-* **[[How to install|Installation and Running Builds]]**
+* **[[How to install|Installation]]**
 
 
 
