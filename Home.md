@@ -21,7 +21,7 @@ Welcome to EmindSoft HybridOS Wiki
 
 * **[[Requirements]]**
 * **[[Establishing a Build Environment]]**
-* **[[Downloading the Source|Downloading the source]]**
+* **[[Download and Building|Download and Building]]**
 * **[[How to Build the System|How to Building the System]]**
 * **[[How to Run the System On qemu |Android-x86-On-Qemu]]**
 * **[[Troubleshootting &QA|Known Issues]]**
