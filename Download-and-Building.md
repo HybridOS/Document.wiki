@@ -201,15 +201,24 @@ If you want to add new target for your x86 device, refer to the [article](http:/
 ###Using lunch command (recommended)
 Now you can select a target by lunch command:
 
-~~~~
-$ lunch $TARGET_PRODUCT-$TARGET_BUILD_VARIANT
-~~~~
+## Choose a Target
 
-where $TARGET_PRODUCT is any target described in the previous section, and possible values of $TARGET_BUILD_VARIANT are eng, user, userdebug. For example:
+Choose which target to build with lunch. The exact configuration can be passed as an argument. First you should run the following command:
 
-~~~~
-$ lunch android_x86-userdebug
-~~~~
+ ```
+lunch
+ ```
+
+Then you will see many targets. In our project, we usually choose "android_x86_64-x" targets to build. There are three kinds of build type:
+
+BuildType | Use |
+--------- | --- |
+user      | limited access; suited for production |
+userdebug | like "user" but with root access and debuggability; preferred for debugging |
+eng       | development configuration with additional debugging tools |
+
+For more information about building for and running on actual hardware, see [Running Builds](https://source.android.com/source/running.html).
+
 
 Then you can build by m command( m command is equivalent to make, but you can use it in any subdirectory of the android-x86 tree.
 **Note:**there are 2 types of images we can build using make (iso_img or efi_img):
@@ -302,6 +311,6 @@ Since honeycomb-x86, we supports the hybrid iso format. That is, the iso could b
 $ dd if=out/target/product/x86/android_x86.iso of=/dev/sdX
 ~~~~
 
-where /dev/sdX is the device name of your USB disk. This feature is only available for iso files released after 2011/12/25. **Note usb_img is deprecated. Do not use it anymore.**
+where ```/dev/sdX``` is the device name of your USB disk. This feature is only available for iso files released after 2011/12/25. **Note usb_img is deprecated. Do not use it anymore.**
 
 Please see [Installation](https://github.com/HybridOS/Document/wiki/Installation) page to know details about installation.
