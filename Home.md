@@ -29,7 +29,7 @@ Welcome to EmindSoft HybridOS Wiki
 
 **The sub-projects in openthos are shown below:**
 
-  * [Automated-testing](Automated-testing)
+  * [Testing](Automated-testing)
   * [[Secure boot|Secure-Boot]]
   * [[Recovery_for_windows|recovery_for_windows]]
   * [[Multi-Window|谢仲天]]
