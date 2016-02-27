@@ -304,4 +304,4 @@ $ dd if=out/target/product/x86/android_x86.iso of=/dev/sdX
 
 where /dev/sdX is the device name of your USB disk. This feature is only available for iso files released after 2011/12/25. **Note usb_img is deprecated. Do not use it anymore.**
 
-Please see [Installation]() page to know details about installation.
+Please see [Installation](https://github.com/HybridOS/Document/wiki/Installation) page to know details about installation.
