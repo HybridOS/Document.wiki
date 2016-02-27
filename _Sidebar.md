@@ -19,9 +19,6 @@
 
 ### Download and building
 
-* **[[Requirements]]**
-* **[[Establishing a Build Environment]]**
-
 * **[[Download and Building|Download and Building]]**
 
 * **[[How to Building the System]]**
