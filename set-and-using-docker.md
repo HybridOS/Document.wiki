@@ -23,32 +23,37 @@ sudo docker images
 
 ###<3>Stop docker: ```service docker stop```. Verify no docker process is running ```ps faux```
 
-   Make a backup - ```tar -zcC /var/lib docker > /bak/var_lib_docker-backup-$(date +%s).tar.gz```
+   Make a backup 
+ ```tar -zcC /var/lib docker > /bak/var_lib_docker-backup-$(date +%s).tar.gz```
 
-   Move the /var/lib/docker directory to your new partition: ```mv /var/lib/docker /home/zhongtian/workdir/lib/docker/```
+   Move the /var/lib/docker directory to your new partition: 
+```
+mv /var/lib/docker /home/zhongtian/workdir/lib/docker/  ```
 
-   ```ln -s /mnt/pd0/docker /var/lib/docker```
+```ln -s /mnt/pd0/docker /var/lib/docker```
 
 ###<4>edit docker default run dir config file
 
   ```mkdir -p  /home/zhongtian/workdir/lib/docker```
 
-  ```sudo vim /etc/default/docker```
+```sudo vim /etc/default/docker
 
 -DOCKER_OPTS="--dns 8.8.8.8 --dns 8.8.4.4"
 
 +DOCKER_OPTS="--dns 8.8.8.8 --dns 8.8.4.4 -g /home/zhongtian/workdir/lib/docker"
 
+```
 
 
-###<4> Start docker back up ```service docker start```
+###<4> Start docker back up 
+```service docker start```
 
 
 
 
 
 ###<5> create a file name 'Dockerfile' and add some cmd line 
-
+```
 -----------------------------------------------------------
 
 FROM ubuntu:15.10
@@ -76,7 +81,7 @@ xsltproc unzip squashfs-tools python-mako
 WORKDIR /var/aosp
 
 -----------------------------------------------------------------------
-
+```
 copy a 'source.list' file in the same dir with 'Dockerfile' 
 
 
@@ -85,7 +90,7 @@ copy a 'source.list' file in the same dir with 'Dockerfile'
 
   ```sudo docker build -t aosp-build . ```
 
-#if successed, a docker image named 'aosp-build' was produced,then you can do as below
+if successed, a docker image named 'aosp-build' was produced,then you can do as below
 
 
 
@@ -93,12 +98,13 @@ copy a 'source.list' file in the same dir with 'Dockerfile'
 
 ```sudo docker run -v /home/zhongtian/workdir/android-x86/docker:/var/aosp/source -i -t --name aosp-l aosp-build bash```
 
-#if succesed, you will go into a docker env, ctrl+d or ```exit``` can quit docker;
+if succesed, you will go into a docker env, ctrl+d or ```exit``` can quit docker;
 
-#next time you only click as below start a contianer
-
+next time you only click as below start a contianer
+```
 sudo docker start -ai aosp-l
 
+```
 
 ###<8>Commit Changes to Docker
 To create a new image from changes to a container, it’s a simple as running just one command. 
