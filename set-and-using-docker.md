@@ -1,7 +1,7 @@
-Using docker build android on ubuntu:14.04 
+Using docker build Android
 ===
 
-###<1>docker installation on ubuntu 14.04.03
+###<1>Docker installation on ubuntu 14.04.03
 
  ```sudo apt-get install docker.io docker```
 
