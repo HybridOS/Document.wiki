@@ -1,16 +1,14 @@
-配置Orache JDK
+配置Orache JDK 1.6 for android 4.4 below
+===
+ Download from [baidu cloud](http://pan.baidu.com/s/1skgbiTf) or [oracle offical](http://www.oracle.com/technetwork/java/javasebusiness/downloads/java-archive-downloads-javase6-419409.html) 
 
-(1) 配置JAVA_HOME和PATH环境$ sudo vi /etc/profile 件的末尾加上如下部分：
-
+(1) 配置JAVA_HOME和PATH环境```$ sudo vi /etc/profile ```件的末尾加上如下部分：
+```
 JAVA_HOME=/usr/local/java/jdk1.6.0_45
 PATH=$PATH:$HOME/bin:$JAVA_HOME/bin
 export JAVA_HOME
 export PATH
-
-    1
-    2
-    3
-    4
+```
 
 (2) 配置ubuntu的JDK和JRE的位置
 ```
@@ -29,7 +27,7 @@ $ sudo update-alternatives --set javaws /usr/local/java/jdk1.6.0_45/bin/javaws
 $ sudo update-alternatives --set jar /usr/local/java/jdk1.6.0_45/bin/jar
 $ sudo update-alternatives --install "/usr/bin/javadoc" "javadoc" "/usr/local/java/jdk1.6.0_45/bin/javadoc"  1
 
-
+```
 
 配置完成后，执行如下命令使其立即生效。
 ```
