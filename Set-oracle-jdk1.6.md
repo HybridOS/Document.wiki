@@ -1,6 +1,28 @@
-配置Orache JDK 1.6 for android 4.4 below
+配置Orache JDK 1.6 for android-4.4 
 ===
  Download from [baidu cloud](http://pan.baidu.com/s/1skgbiTf) or [oracle offical](http://www.oracle.com/technetwork/java/javasebusiness/downloads/java-archive-downloads-javase6-419409.html) 
+
+### Install安装Oracle JDK
+
+(1) 创建java目录
+```
+$ sudo mkdir -p /usr/local/java
+```
+
+将你下载的jdk-6u45-linux-x64.bin拷贝至/usr/local/java目录
+```
+$ cd /usr/local/java
+$ sudo cp /home/zhongtian/Downloads/jdk-6u45-linux-x64.bin .
+```
+
+(2) 解压bin文件：
+```
+$ sudo chmod +x jdk-6u45-linux-x64.bin
+$ sudo ./jdk-6u45-linux-x64.bin
+$ sudo rm -rf jdk-6u45-linux-x64.bin
+```
+
+### Config 配置Orache JDK
 
 (1) 配置JAVA_HOME和PATH环境```$ sudo vi /etc/profile ```件的末尾加上如下部分：
 ```
@@ -14,8 +36,8 @@ export PATH
 ```
 $ sudo update-alternatives --install "/usr/bin/java" "java" "/usr/local/java/jdk1.6.0_45/bin/java" 1
 $ sudo update-alternatives --install "/usr/bin/javac" "javac" "/usr/local/java/jdk1.6.0_45/bin/javac" 1
-$ sudo update-alternatives --install "/usr/bin/javaws" "javaws" "/usr/local/java/jdk1.6.0_45/bin/javaws" 1
 $ sudo update-alternatives --install "/usr/bin/jar" "jar" "/usr/local/java/jdk1.6.0_45/bin/jar" 1
+$ sudo update-alternatives --install "/usr/bin/javaws" "javaws" "/usr/local/java/jdk1.6.0_45/bin/javaws" 1
 $ sudo update-alternatives --install "/usr/bin/javadoc" "javadoc" "/usr/local/java/jdk1.6.0_45/bin/javadoc"  1
 ```
 
@@ -23,9 +45,9 @@ $ sudo update-alternatives --install "/usr/bin/javadoc" "javadoc" "/usr/local/ja
 ```
 $ sudo update-alternatives --set java /usr/local/java/jdk1.6.0_45/bin/java
 $ sudo update-alternatives --set javac /usr/local/java/jdk1.6.0_45/bin/javac
-$ sudo update-alternatives --set javaws /usr/local/java/jdk1.6.0_45/bin/javaws
 $ sudo update-alternatives --set jar /usr/local/java/jdk1.6.0_45/bin/jar
-$ sudo update-alternatives --install "/usr/bin/javadoc" "javadoc" "/usr/local/java/jdk1.6.0_45/bin/javadoc"  1
+$ sudo update-alternatives --set javaws /usr/local/java/jdk1.6.0_45/bin/javaws
+$ sudo update-alternatives --set javadoc /usr/local/java/jdk1.6.0_45/bin/javadoc
 
 ```
 
