@@ -22,6 +22,7 @@ Welcome to EmindSoft HybridOS Wiki
 * **[[Download and Building|Download and Building]]**
 * **[[How to Build the System|How to Building the System]]**
 * **[[Run HybridOS On Qemu |Android-x86-On-Qemu]]**
+* **[[Devlopment | set-and-using-docker]]**
 * **[[Troubleshootting &QA|Known Issues]]**
 
 
