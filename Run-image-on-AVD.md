@@ -4,6 +4,7 @@
 android list avd
 ```
 **Creates a new Android Virtual Device.**
+
 ```android create avd ```
 
 **Run avd**
