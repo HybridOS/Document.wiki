@@ -12,9 +12,12 @@ Reverse Tools
 
 详细步骤
 
-    解包apk文件：apktool网页中的说明文档一致
+    解包apk文件,获取其资源文件；
+```
+apktool  d sampleApp.apk
+```
 
-    装换odex文件为dex文件：这里有一些区别，文档中的说明是需要通过adb工具来完成的，在此我们直接将Launcher.odex文件和framework文件夹拷贝到工作目录来完成，具体内容如下：
+    转换odex文件为dex文件：这里有一些区别，文档中的说明是需要通过adb工具来完成的，在此我们直接将Launcher.odex文件和framework文件夹拷贝到工作目录来完成，具体内容如下：
 
     cp Launcher.odex YOUR_WORK_DIR
     cp -r framework YOUR_WORK_DIR
