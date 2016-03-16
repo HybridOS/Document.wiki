@@ -64,3 +64,41 @@ Screenshoot lollipop-x86：
 
 Screenshoot marshmallow-x86：
 ![marshmallow-x86-on-qemu](https://github.com/HybridOS/Document/blob/master/picture/marshmallow-x86-on-qemu.png  "marshmallow-x86-on-qemu")：
+
+
+---
+* **qemu配置网卡的两种方法**：
+> 我之前进行过相关的测试，qemu这一块的网络连接的相关方法分享一下，配置起来稍微麻烦一点，需要创建虚拟网卡；
+如果在本地测试可以通端口映射的方式进行；方法如下：
+
+方法一：创建虚拟网卡（注意本地机器上创建的虚拟网卡和qemu上的配置的地址网段的关系）
+* 一、需要安装的工具软件：
+
+```
+apt-get install bridge-utils        # 虚拟网桥工具
+apt-get install uml-utilities       # UML（User-mode linux）工具
+```
+* 二、配置虚拟网卡的命令：
+
+```
+sudo ifconfig tap0 down
+sudo tunctl -d tap0
+sudo tunctl -b -u $USER -t tap0
+sudo ifconfig tap0 192.168.10.1 promisc up
+```
+
+* 三、qemu启动时需要添加相关参数，启动命令如下：
+```
+sudo qemu-system-x86_64 -enable-kvm -m 1024 -smp 2  -hda qemu-test/vdisk.img -cdrom android-x86.iso -net nic,vlan=0 -net tap,vlan=0,ifname=tap0,script=no,downscript=no
+```
+【note 起来之后在qemu中通过命令行设置ip地址】
+
+* 然后在宿主机上使用adb connect x.x.x.x  连接qemu中的android系统进行相关的操作；
+
+方法二、在启动qemu的时候直接进行端口映射：
+```
+sudo qemu-system-x86_64 -enable-kvm -m 1024 -smp 2  -hda ./vdisk.img -cdrom android_x86_64.iso -redir tcp:5555::5555
+adb shell
+```
+当前三个版本的android-x86 4.4 、5.1.1、 6.0都可以正常使用qemu启动（测试环境 ubuntu 14.04）， android-x86 4.4版本在
+qemu上启动之后鼠标键盘无响应（这个问题还没有去查）；其余版本均可正常操作；
