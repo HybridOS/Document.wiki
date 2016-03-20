@@ -27,3 +27,5 @@ Finally run command as below to sync:
 ```
 repo sync -j8
 ```
+
+[Emind | emind openvpn]
