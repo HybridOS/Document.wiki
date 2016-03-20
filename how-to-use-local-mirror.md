@@ -10,18 +10,20 @@ Only need the following a few simple steps can be done:
  eg:
  repo init -u git://192.168.1.69/android-x86-mirror/manifest -b lollipop-x86
 ```
- change root to source code directory and edit``` .repo/manifest.xml``` file
+ change root to source code directory and edit ``.repo/manifest.xml`` file
  
  use the URL as below:
 ```
  fetch="git://192.168.1.69/android-aosp/mirror" />
 ```
  Disable googlesource URL
+
 ```
  <!--fetch="https://android.googlesource.com/" -->
-``
+```
 
 Finally run command as below to sync:
+
 ```
 repo sync -j8
 ```
