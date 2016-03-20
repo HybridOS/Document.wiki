@@ -125,3 +125,4 @@ Docker uses the “commits are cheap” concept in its design.
 
 You’re encouraged to commit frequently and at any point in an image’s history, much like version control.
 
+[[Local Mirror|how to use local mirror]]
