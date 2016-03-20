@@ -4,7 +4,7 @@ Using Local mirror to speed your developing
 >Due to network bandwidth poor, so we set a local android Source code mirror server to speed our downloading;
 
 Only need the following a few simple steps can be done:
-* Firsst step:
+* First step:
 ```
  repo init -u $URL -b $BRANCH
  eg:
