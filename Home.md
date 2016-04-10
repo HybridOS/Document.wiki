@@ -14,7 +14,7 @@ Welcome to EmindSoft HybridOS Wiki
 ### Getting start
 
 * **[[Get ISO and Install|Installation]]**
-
+* **[Git and Repo](http://source.android.com/source/using-repo.html)**
 
 
 ### Download and building
