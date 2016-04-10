@@ -36,6 +36,7 @@ Welcome to EmindSoft HybridOS Wiki
   * [[Multi-Window|谢仲天]]
   * [[GPU passthrough|gpu_passthrough]]
   * [[virtio-gpu|virtio-gpu]]
+  * [[CM-Porting|CMPorting]]
 
 ### Developers
 
