@@ -37,6 +37,7 @@ Welcome to EmindSoft HybridOS Wiki
   * [[GPU passthrough|gpu_passthrough]]
   * [[virtio-gpu|virtio-gpu]]
   * [[CM-Porting|CMPorting]]
+  * [[Webbrowser|Chromium]]
 
 ### Developers
 
