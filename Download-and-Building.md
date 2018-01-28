@@ -74,7 +74,7 @@ The Android Open Source Project (AOSP) requires Java 7 and Android-x86 also requ
 
 ~~~~
     $ sudo apt-get update
-    $ sudo apt-get install openjdk-7-jdk
+    $ sudo apt-get install openjdk-8-jdk
 ~~~~
 
 If you encounter version errors for Java, set its path as described in the ***Wrong Java Version*** section below.
