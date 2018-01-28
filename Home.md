@@ -2,7 +2,7 @@ Welcome to EmindSoft HybridOS Wiki
 ===
 
 
-###Overview
+### Overview
 
 * **[[Introduction|openthos-goal-en]]**
 * **[[Plan|2016-work-manpower-plan-en]]**
@@ -26,7 +26,7 @@ Welcome to EmindSoft HybridOS Wiki
 * **[[Troubleshootting &QA|Known Issues]]**
 
 
-###Sub Projects
+### Sub Projects
 
 **The sub-projects in openthos are shown below:**
 
@@ -43,7 +43,7 @@ Welcome to EmindSoft HybridOS Wiki
 
 * **[[Project members|developer list]]**
 
-###Related Documents
+### Related Documents
 
 * **[Learn how to use repo](https://source.android.com/source/using-repo.html)**
 * **[Learn how to use git](http://git-scm.com/doc)**
