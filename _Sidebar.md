@@ -2,7 +2,7 @@
 ===
 
 
-###Overview
+### Overview
 
 * **[[Introduction|openthos-goal-en]]**
 * **[[Plan|2016-work-manpower-plan-en]]**
@@ -26,7 +26,7 @@
 * **[[Troubleshootting|Known Issues]]**
 
 
-###Sub Projects
+### Sub Projects
 
   * [Xposed Howto](https://github.com/openthos/xposed-analysis/wiki) 
   * [[Secure boot Howto|Secure-Boot]]
@@ -34,7 +34,7 @@
   * [[Multi-Window|谢仲天]]
   * [[CTS Howto|CTS]]
 
-###Development
+### Development
 
 * **[[introduction|develop_introductioin]]**
 
