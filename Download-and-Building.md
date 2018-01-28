@@ -16,7 +16,7 @@
 
 ###Some Requirements
 
-> The Android-x86 and Android  build is routinely tested in-house on recent versions of Ubuntu LTS (14.04 or 15.10), but most other distributions(fedora ..) should have the required build tools available.
+> The Android-x86 and Android  build is routinely tested in-house on recent versions of Ubuntu LTS (16.04 ), but most other distributions(fedora ..) should have the required build tools available.
 Before you download and build the Android-x86 source code, ensure your system meets the following requirements:
 
 * A Linux or Mac OS system（maybe）. Certianly it is also possible to build Android-x86 in a virtual machine(not recomend) on a unsupported systems such as Windows. If you are running Linux in a virtual machine, you need at least 16GB of RAM/swap and 100GB or more of disk space in order to build the Android-x86 tree. See disk size requirements below.
