@@ -1,4 +1,4 @@
-Welcome to EmindSoft HybridOS Wiki
+Welcome to HybridOS Wiki
 ===
 
 
