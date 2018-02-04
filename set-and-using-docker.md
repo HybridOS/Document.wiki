@@ -126,3 +126,7 @@ Docker uses the “commits are cheap” concept in its design.
 You’re encouraged to commit frequently and at any point in an image’s history, much like version control.
 
 [[Local Mirror|how to use local mirror]]
+
+1、在A机压缩后，复制到B机器并解压缩tar -cf – /opt/dir1 | ssh 192.168.0.116 “cd /opt; tar -xf -”
+2、在A机压缩，并将压缩文件复制到B机tar -cf – /opt/dir1 | ssh 192.168.0.116 “cd /opt; cat – > dir1.tar”
+3、将A机d压缩文件，复制到B机并解压缩zcat dir.tar | ssh 192.168.0.116 “cd /opt; tar -xf -”
