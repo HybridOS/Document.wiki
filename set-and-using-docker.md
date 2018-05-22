@@ -6,12 +6,12 @@ Using docker build Android
  ```sudo apt-get install docker.io docker```
 
 
-###<2> pull ubuntu15.10 docker image
+###<2> pull ubuntu14.04 docker image
 
 ```
 sudo docker images
 
-sudo docker pull ubuntu:15.10
+sudo docker pull ubuntu:14.04
 
 sudo docker images
 
@@ -56,8 +56,7 @@ sudo vim /etc/default/docker
 ###<5> create a file name 'Dockerfile' and add some cmd line 
 ```
 -----------------------------------------------------------
-
-FROM ubuntu:15.10
+FROM ubuntu:14.04
 
 
 
@@ -69,7 +68,7 @@ ENV DEBIAN_FRONTEND noninteractive
 
 
 
-RUN apt-get install -y git-core gnupg flex bison gperf build-essential \
+RUN apt update ; apt install -y git-core gnupg flex bison gperf build-essential \
 
 zip curl zlib1g-dev gcc-multilib g++-multilib libc6-dev-i386 lib32ncurses5-dev \
 
