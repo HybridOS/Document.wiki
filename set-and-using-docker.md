@@ -1,12 +1,12 @@
 Using docker build Android
 ===
 
-###<1>Docker installation on ubuntu 14.04.03
+### <1>Docker installation on ubuntu 14.04.03
 
  ```sudo apt-get install docker.io docker```
 
 
-###<2> pull ubuntu14.04 docker image
+### <2> pull ubuntu14.04 docker image
 
 ```
 sudo docker images
@@ -19,7 +19,7 @@ sudo docker images
 ```
 
 
-###<3>Stop docker: 
+### <3>Stop docker: 
 ```service docker stop```.
  Verify no docker process is running ```ps faux```
 
@@ -33,7 +33,7 @@ mv /var/lib/docker /home/zhongtian/workdir/lib/docker/
 ln -s /mnt/pd0/docker /var/lib/docker
 ```
 
-###<4>edit docker default run dir config file
+### <4>edit docker default run dir config file
 
 ```
 mkdir -p  /home/zhongtian/workdir/lib/docker
@@ -46,14 +46,14 @@ sudo vim /etc/default/docker
 ```
 
 
-###<4> Start docker back up 
+### <4> Start docker back up 
 ```service docker start```
 
 
 
 
 
-###<5> create a file name 'Dockerfile' and add some cmd line 
+### <5> create a file name 'Dockerfile' and add some cmd line 
 ```
 -----------------------------------------------------------
 FROM ubuntu:14.04
@@ -86,7 +86,7 @@ copy a 'source.list' file in the same dir with 'Dockerfile'
 
 
 
-###<6> build a docker image named 'aosp-build'
+### <6> build a docker image named 'aosp-build'
 
   ```sudo docker build -t aosp-build . ```
 
@@ -94,7 +94,7 @@ if successed, a docker image named 'aosp-build' was produced,then you can do as 
 
 
 
-###<7>create a docker container named "aosp-l"
+### <7>create a docker container named "aosp-l"
 
 ```sudo docker run -v /home/zhongtian/workdir/android-x86/docker:/var/aosp/source -i -t --name aosp-l aosp-build bash```
 
@@ -106,7 +106,7 @@ sudo docker start -ai aosp-l
 
 ```
 
-###<8>Commit Changes to Docker
+### <8>Commit Changes to Docker
 To create a new image from changes to a container, it’s a simple as running just one command. 
 
 Before we do so, however, let’s change the container!
