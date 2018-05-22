@@ -36,7 +36,7 @@ Welcome to HybridOS Wiki
   * [[Multi-Window|谢仲天]]
   * [[GPU passthrough|gpu_passthrough]]
   * [[virtio-gpu|virtio-gpu]]
-  * [[CM-Porting|CMPorting]]
+  * [[Lineageos-Porting|LineageosPorting]]
   * [[Webbrowser|Chromium]]
 
 ### Developers
